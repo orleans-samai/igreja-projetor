@@ -23,6 +23,10 @@ Bíblia inteira funciona **sem internet**.
   <img src="docs/janelas.svg" alt="As quatro janelas: cabine, telão, palco e pedido do pastor" width="100%">
 </p>
 
+## Na prática
+
+Antes do culto, prepare a sequência na cabine e confira a saída no projetor. Avance entre os itens e verifique a legibilidade do fundo da igreja.
+
 ## No culto
 
 1. Abra o **Lúmen** pelo Menu Iniciar.
